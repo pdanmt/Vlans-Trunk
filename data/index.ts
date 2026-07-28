@@ -7,5 +7,6 @@ export const summary: SummaryBody[] = [
     { title: "VLANs - Configuração", href: '/config' },
     { title: "TRUNKS - O que são", href: '/trunk-o-que-sao' },
     { title: "Portas Trunk x Portas de Acesso", href: '/trunk-x-acesso' },
+    { title: "VLANs - Configuração do Trunk de rede", href: '/config-trunk' },
     { title: "Referências", href: '/referencias' },
 ]

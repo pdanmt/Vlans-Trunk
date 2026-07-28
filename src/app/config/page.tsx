@@ -39,7 +39,7 @@ export default function Funcionamento() {
             </Paragraph>
 
             <Paragraph>
-                Para isso, é preciso fazer a configuração seguindo os seguintes passos:
+                Para isso, é preciso fazer a configuração seguindo os seguintes passos (antes deve-se ter a estrutura básica de computadores e switch, vista nas aulas anteriores):
             </Paragraph>
 
             <Paragraph>
