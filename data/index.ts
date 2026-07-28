@@ -1,0 +1,9 @@
+import { SummaryBody } from "../components/summary";
+
+export const summary: SummaryBody[] = [
+    { title: "VLANs - O que são e para que servem", href: '/' },
+    { title: "VLANs - Como funcionam", href: '/funcionamento' },
+    { title: "VLANs - Switches de camada 1, 2 e 3", href: '/switches' },
+    { title: "VLANs - Configuração ", href: '/config' },
+    { title: "VLANs - Referências ", href: '/referencias' },
+]
