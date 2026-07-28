@@ -11,8 +11,10 @@ export function Header() {
             borderTopRightRadius={10}
             backgroundImage="linear-gradient(to bottom, $blue11, $blue8)"
             justify={'center'}
-            alignItems={'center'}
             position="relative"
+            style={{
+                alignItems: 'center'
+            }}
         >
             <Image
                 src={logoIff}
