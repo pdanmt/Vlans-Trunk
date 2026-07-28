@@ -26,11 +26,12 @@ const SummaryItem = ({ title, href }: SummaryBody) => {
             py={5}
             fontSize={14}
             color={isActive ? '$blue11' : 'black'}
-            alignContent={'center'}
             textDecorationLine="none"
+            style={{
+                alignItems: 'center',
+                alignContent: 'center',
+            }}
             asChild
-            transition={'0.2s'}
-            align={"center"}
         >
             <Link
                 href={href}

@@ -1,9 +1,7 @@
 'use client'
 
 import { YStack } from "tamagui";
-import { ImageCustom } from "../../../components/image";
 import { ItemHeader } from "../../../components/itemHeader";
-import switches from '../../../assets/switches.jpg'
 import { Paragraph } from "../../../components/paragraph";
 
 export default function Switches() {
