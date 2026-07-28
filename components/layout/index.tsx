@@ -16,7 +16,7 @@ export function Layout({
       p={100}
     >
       <YStack
-        width={'80%'}
+        width={'80vw'}
         height={'auto'}
         bg={'$gray2'}
         m={'auto'}
