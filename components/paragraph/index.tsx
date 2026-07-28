@@ -8,9 +8,9 @@ export function Paragraph({
                 pt={10}
                 fontSize={16}
                 color={'black'}
-                textAlign={'justify'}
                 style={{
                     textIndent: 30,
+                    textAlign: 'justify',
                 }}
             >
                 {children}
