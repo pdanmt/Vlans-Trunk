@@ -43,55 +43,67 @@ export default function Funcionamento() {
             </Paragraph>
 
             <Paragraph>
-                <strong>1.</strong> Switch(config)#INT F0/...(número da porta): acessa a interface (porta) que será configurada para adicionar uma VLAN.
+                <strong>1.</strong> Switch&gt;: ao pressionar ENTER, inicia o acesso ao programa de configuração do switch.
             </Paragraph>
 
             <Paragraph>
-                <strong>2.</strong> Switch&gt;: ao pressionar ENTER, inicia o acesso ao programa de configuração do switch.
+                <strong>2.</strong> Switch&gt;ENA: comando utilizado para sair do modo usuário e acessar o modo administrador do equipamento.
             </Paragraph>
 
             <Paragraph>
-                <strong>3.</strong> Switch&gt;ENA: comando utilizado para sair do modo usuário e acessar o modo administrador do equipamento.
+                <strong>3.</strong> Switch#CONF T: acessa o modo de configuração global, que funciona como um painel de controle para configurar os dispositivos Cisco.
             </Paragraph>
 
             <Paragraph>
-                <strong>4.</strong> Switch#CONF T: acessa o modo de configuração global, que funciona como um painel de controle para configurar os dispositivos Cisco.
+                <strong>4.</strong> Switch(config)#VLAN ...(número): cria uma nova VLAN utilizando o número informado como identificador.
             </Paragraph>
 
             <Paragraph>
-                <strong>5.</strong> Switch(config)#VLAN ...(número): cria uma nova VLAN utilizando o número informado como identificador.
+                <strong>5.</strong> Switch(config-vlan)#NAME ...: atribui um nome para a VLAN criada, facilitando sua identificação e gerenciamento.
             </Paragraph>
 
             <Paragraph>
-                <strong>6.</strong> Switch(config-vlan)#NAME ...: atribui um nome para a VLAN criada, facilitando sua identificação e gerenciamento.
+                <strong>6.</strong> Switch(config-vlan)#END: encerra o modo de configuração da VLAN e retorna ao modo privilegiado.
             </Paragraph>
 
             <Paragraph>
-                <strong>7.</strong> Switch(config-vlan)#END: encerra o modo de configuração da VLAN e retorna ao modo privilegiado.
+                <i>OBS.:</i> Repetir os passos 1 - 6 para cada VLAN que se deseja criar.
             </Paragraph>
 
             <Paragraph>
-                <strong>8.</strong> Switch#SHOW VLAN BRIEF: exibe um resumo da configuração das VLANs existentes no Switch, mostrando quais portas estão associadas a cada uma delas.
+                <strong>7.</strong> Switch#SHOW VLAN BRIEF: exibe um resumo da configuração das VLANs existentes no Switch, mostrando quais portas estão associadas a cada uma delas.
             </Paragraph>
 
             <Paragraph>
-                <strong>9.</strong> Switch(config-if)#SW + tecla Tab: atalho utilizado para completar o comando Switchport, facilitando a configuração da interface.
+                <strong>8.</strong> Switch#CONF T: acessa o modo de configuração global, que funciona como um painel de controle para configurar os dispositivos Cisco.
             </Paragraph>
 
             <Paragraph>
-                <strong>10.</strong> Switch(config-if)#SWitchport ACC + tecla Tab: atalho utilizado para completar o comando Switchport access, responsável por configurar uma porta de acesso.
+                <strong>9.</strong> Switch(config)#INT F0/...(número da porta): acessa a interface (porta) que será configurada para adicionar uma VLAN.
             </Paragraph>
 
             <Paragraph>
-                <strong>11.</strong> Switch(config-if)#SWitchport ACCess VLAN (número da VLAN): associa a porta selecionada a uma VLAN específica, permitindo que os dispositivos conectados a essa porta façam parte da rede virtual configurada.
+                <strong>10.</strong> Switch(config-if)#SW + tecla Tab: atalho utilizado para completar o comando Switchport, facilitando a configuração da interface.
             </Paragraph>
 
             <Paragraph>
-                <strong>12.</strong> Switch(config-if)#EXIT ou CTRL + Z: sai do modo de configuração atual e retorna para um nível anterior de configuração.
+                <strong>11.</strong> Switch(config-if)#SWitchport ACC + tecla Tab: atalho utilizado para completar o comando Switchport access, responsável por configurar uma porta de acesso.
             </Paragraph>
 
             <Paragraph>
-                <strong>13.</strong> Switch#WR: salva as alterações realizadas na configuração do Switch, garantindo que elas sejam mantidas após reinicializações do equipamento.
+                <strong>12.</strong> Switch(config-if)#SWitchport ACCess VLAN (número da VLAN): associa a porta selecionada a uma VLAN específica, permitindo que os dispositivos conectados a essa porta façam parte da rede virtual configurada.
+            </Paragraph>
+
+            <Paragraph>
+                <strong>13.</strong> Switch(config-if)#EXIT ou CTRL + Z: sai do modo de configuração atual e retorna para um nível anterior de configuração.
+            </Paragraph>
+
+            <Paragraph>
+                <i>OBS.:</i> Repetir os passos 8 - 13 para cada interface utilizada no switch.
+            </Paragraph>
+
+            <Paragraph>
+                <strong>14.</strong> Switch#WR: salva as alterações realizadas na configuração do Switch, garantindo que elas sejam mantidas após reinicializações do equipamento.
             </Paragraph>
 
             <Paragraph>
